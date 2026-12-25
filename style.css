@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(181, 211, 212);
+    font-family: Tahoma,sans-serif;
+}
+h1{
+    color: darkred;
+    font-size: 40px;
+    text-align:center;
+}
+.name{
+    color: green;
+}
+#title{
+    color: darkblue;
+}
+img{
+    border: 3px solid blue;
+    border-radius: 15px;
+    padding: 20px;
+    /*margin: 20px;*/
+    box-shadow: 5px 5px 10px rgb(215, 109, 127);
+    background-color: white;
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+img:hover{
+    background-color: plum;
+    transform: scale(1.1);
+}
